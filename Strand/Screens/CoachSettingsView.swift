@@ -133,7 +133,8 @@ struct CoachSettingsView: View {
                     CoachModelPickerSheet(models: modelSnapshot, selected: coach.model) { picked in
                         if let picked { coach.model = picked }
                     }
-                }            }
+                }
+            }
         }
     }
 
